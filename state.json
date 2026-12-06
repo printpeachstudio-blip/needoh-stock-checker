@@ -1,18 +1,18 @@
 {
   "Amazon UK": {
-    "checked": "2026-12-06 00:39:28",
+    "checked": "2026-12-06 08:18:12",
     "price": null,
-    "status": "watching",
+    "status": "out",
     "url": "https://www.amazon.co.uk/s?k=needoh+advent+calendar+2026"
   },
   "Bigjigs": {
-    "checked": "2026-12-06 00:38:42",
+    "checked": "2026-12-06 08:17:24",
     "price": 29.99,
     "status": "out",
     "url": "https://www.bigjigstoys.co.uk/products/needoh-advent-calendar-sysqmac26"
   },
   "Bigjigs (2nd listing)": {
-    "checked": "2026-12-06 00:38:47",
+    "checked": "2026-12-06 08:17:26",
     "price": 29.99,
     "status": "out",
     "url": "https://www.bigjigstoys.co.uk/products/squishmas-advent-calendar-nee-doh"
@@ -24,38 +24,38 @@
     "url": "https://www.cogstoysandgames.ie/products/needoh-advent-calendar-2026"
   },
   "Fun House Toys": {
-    "checked": "2026-12-06 00:38:57",
+    "checked": "2026-12-06 08:17:40",
     "price": 44.99,
     "status": "out",
     "url": "https://www.funhousetoys.co.uk/products/needoh-advent-calendar-24-day-of-squishmas"
   },
   "Infinity Collectables": {
-    "checked": "2026-12-06 00:39:04",
+    "checked": "2026-12-06 08:17:47",
     "price": null,
     "status": "watching",
     "url": "https://www.infinitycollectables.com/search?q=needoh+advent"
   },
   "Jukupop": {
-    "checked": "2026-12-06 00:39:01",
+    "checked": "2026-12-06 08:17:44",
     "price": null,
     "status": "watching",
     "url": "https://jukupop.com/search?q=needoh+advent"
   },
   "Scribbler": {
-    "checked": "2026-12-06 00:38:49",
+    "checked": "2026-12-06 08:17:32",
     "price": null,
     "status": "watching",
     "url": "https://www.scribbler.com/search?q=needoh+advent"
   },
   "The Dyslexia Shop": {
-    "checked": "2026-12-06 00:39:12",
+    "checked": "2026-12-06 08:17:54",
     "price": 44.99,
     "status": "out",
     "url": "https://www.thedyslexiashop.co.uk/products/needoh-advent-calendar-24-fidget-toys-for-adhd-and-sensory-play"
   },
   "Toy Street": {
-    "checked": "2026-12-06 00:38:54",
-    "price": 23.12,
+    "checked": "2026-12-06 08:17:35",
+    "price": 23.11,
     "status": "out",
     "url": "https://www.toystreet.co.uk/products/needoh-advent-calendar-2026"
   }
